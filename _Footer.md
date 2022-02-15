@@ -1,7 +1,1 @@
-***
-
-| Если вы нашли ошибку       |
-| :------------------------------------------------------: |
-|ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ   [DBM Russia](https://discord.gg/XZeWBqapE6)ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  |
-|ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ [Ol's Guild](https://discord.gg/8V3Je93CGt)ᅠᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  | 
-|ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠᅠ [issues](https://github.com/ContentJeka/JMODS/issues)ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ ᅠ  | 
+### Если вы нашли ошибку напишите об этом в **_[issues](https://github.com/ContentJeka/JMODS/issues)_** или в **_[дискорд Ol's Guild](https://discord.gg/8V3Je93CGt)_** ну или в **_[дискорд DBM Russia](https://discord.gg/XZeWBqapE6)_**
