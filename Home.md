@@ -1,8 +1,8 @@
 <div align="center">
-  <h1>Документация по JMODS</h1>
+  <h1>Документация по Custom Data</h1>
   <img src="https://img.shields.io/badge/DOCS%20VERSION-0.1-blue?style=for-the-badge">
 </div>
-<img src="https://media.discordapp.net/attachments/934900801879572512/943225533217509436/inv.png?width=1201&height=676">
+<img src="https://images-ext-2.discordapp.net/external/IH5zgpO3fysanpMmUdoQGbI4W4JPP0faC6zyJyccKRY/https/i.imgur.com/lm7wcyx.png?width=328&height=463">
 
 
 
