@@ -2,7 +2,7 @@
   <h1>Документация по Custom Data</h1>
   <img src="https://img.shields.io/badge/DOCS%20VERSION-0.1-blue?style=for-the-badge">
 </div>
-<img src="https://images-ext-2.discordapp.net/external/IH5zgpO3fysanpMmUdoQGbI4W4JPP0faC6zyJyccKRY/https/i.imgur.com/lm7wcyx.png?width=328&height=463">
+<img src="https://images-ext-2.discordapp.net/external/IH5zgpO3fysanpMmUdoQGbI4W4JPP0faC6zyJyccKRY/https/i.imgur.com/lm7wcyx.png?width=1856&height=2621">
 
 
 
